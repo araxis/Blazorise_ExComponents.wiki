@@ -11,7 +11,7 @@
 #### Icon Color & Toggled Icon Color
 ```csharp
 <ToggleIconButton Color="TextColor.Success" ToggledColor="TextColor.Danger" 
-Icon="IconName.Add" ToggledIcon="IconName.Delete" @bind-Value="_value"/>
+                  Icon="IconName.Add" ToggledIcon="IconName.Delete" @bind-Value="_value"/>
 @code
 {
     bool _value = true;
