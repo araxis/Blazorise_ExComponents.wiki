@@ -1,4 +1,3 @@
-## ExDivider
 
 #### With Positioned Title
 ![1](https://user-images.githubusercontent.com/1418779/160397803-95f58354-be8b-475a-8c80-d0af5fc86d1e.png)
