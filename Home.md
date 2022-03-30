@@ -10,3 +10,5 @@ Welcome to the Blazorise Extra Components wiki!
 
 [Toggle Text button](https://github.com/araxis/Blazorise_ExComponents/wiki/Toggle-Text-Button)
 
+[Empty](https://github.com/araxis/Blazorise_ExComponents/wiki/Empty)
+
