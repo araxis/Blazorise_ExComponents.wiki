@@ -12,3 +12,5 @@ Welcome to the Blazorise Extra Components wiki!
 
 [Empty](https://github.com/araxis/Blazorise_ExComponents/wiki/Empty)
 
+[Tile](https://github.com/araxis/Blazorise_ExComponents/wiki/Tile)
+
