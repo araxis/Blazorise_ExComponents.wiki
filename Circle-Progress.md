@@ -4,6 +4,16 @@
 ```csharp
 <CircleProgress Value="30" />
 ```
+#### Multiple segments
+![6](https://user-images.githubusercontent.com/1418779/163780995-5b10b900-2b8e-4e2d-a446-3e20839eb3ab.png)
+
+```csharp
+<CircleProgress Value="64">
+    <Range From="0" To="30" Color="Color.Danger"></Range>
+    <Range From="30" To="50" Color="Color.Warning"></Range>
+    <Range From="50" To="70" Color="Color.Info"></Range>
+</CircleProgress>
+```
 #### Color
 ![2](https://user-images.githubusercontent.com/1418779/161825380-938df677-7083-4c86-9eb6-a0c455f1af33.png)
 
@@ -31,6 +41,24 @@
 
 ```csharp
 <CircleProgress Value="30" ValueTransform="ValueTransform" />
+
+@code {
+
+    private string ValueTransform(double value )
+    {
+        return $"{value} %";
+    }
+
+}
+```
+#### Max value
+progress ring angle is calculated by translating Value from (0 to MaxValue) to (0 to 360).
+By default, MaxValue is set to 100.
+
+![7](https://user-images.githubusercontent.com/1418779/163781281-eb6f75ca-832c-4f50-9fe4-9ce46fec2eea.png)
+
+```csharp
+<CircleProgress Value="197" MaxValue="360" />
 
 @code {
 
